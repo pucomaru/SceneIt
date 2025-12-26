@@ -1,0 +1,112 @@
+# === Python / Django ===
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.py[cod]
+*$py.class
+
+# DB / local settings
+db.sqlite3
+db.sqlite3-journal
+local_settings.py
+
+# Virtual environments
+.env
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Migrations / media
+media/
+staticfiles/
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Build / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Jupyter / Sphinx / Cython
+.ipynb_checkpoints
+docs/_build/
+cython_debug/
+
+# IDEs
+.vscode/
+.ropeproject
+.spyderproject
+.spyproject
+.pybuilder/
+.pyre/
+.pytype/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyrightconfig.json
+.ruff_cache/
+
+# === Node / Vue.js ===
+node_modules/
+dist/
+npm-debug.log
+yarn-error.log
+
+# Vue docs/tests
+docs/_book/
+test/
+
+# === 기타 ===
+*.log
+*.mo
+*.pot
+
+# Celery / Task queues
+celerybeat-schedule
+celerybeat.pid
+
+# PEP 582
+__pypackages__/
+
+# Poetry / Pipenv / PDM (옵션)
+# poetry.lock
+# Pipfile.lock
+# pdm.lock
+.pdm.toml
+poetry.toml
